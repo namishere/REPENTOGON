@@ -1,0 +1,19 @@
+#include <lua.hpp>
+#include <optional>
+#include <cstring>
+
+#include "IsaacRepentance.h"
+#include "../ImGuiFeatures/LogViewer.h"
+#include "LuaCore.h"
+#include "HookSystem.h"
+
+
+#include "Log.h"
+#include "../Patches/XMLData.h"
+
+#include "../LuaInit.h"
+#include "../Patches/MainMenuBlock.h"
+
+#include "ASMPatcher.hpp"
+#include "ASMDefinition.h"
+#include "CustomCallbacks.h"

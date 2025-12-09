@@ -4,7 +4,7 @@
 
 #include "../LuaInterfaces/LuaRender.h"
 #include "../SaveSyncing/SaveSyncing.h"
-#include "../LuaInterfaces/CustomCallbacks.h"
+#include "../LuaInterfaces/CustomCallbacksASM.h"
 
 #include "NullItemsAndCostumes.h"
 #include "CustomCache.h"
